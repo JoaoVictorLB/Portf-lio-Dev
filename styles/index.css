@@ -1,1 +1,6 @@
 @import url(/styles/global.css);
+@import url(/styles/sections.css);
+
+body {
+    grid-template-rows: 100vh 100vh 480px 100vh;
+}

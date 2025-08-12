@@ -25,3 +25,19 @@
     --text-md: normal 16px/140% "Maven Pro", sans-serif;
     --text-sm: normal 14px/140% "Maven Pro", sans-serif;
 }
+
+.grid {
+    display: grid;
+}
+
+.grid-flow-col {
+    grid-auto-flow: column;
+}
+
+.justify-items-center {
+    justify-items: center;
+}
+
+.gap-16 {
+    gap: 16px;
+}
