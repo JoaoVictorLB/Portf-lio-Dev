@@ -26,6 +26,10 @@
     --text-sm: normal 14px/140% "Maven Pro", sans-serif;
 }
 
+header {
+    text-align: center;
+}
+
 h2 {
     font: var(--title-md);
     color: var(--gray-100);
