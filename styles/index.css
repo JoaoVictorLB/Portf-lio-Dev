@@ -2,5 +2,10 @@
 @import url(/styles/sections.css);
 
 body {
+    background-color: var(--gray-500);
     grid-template-rows: 100vh 100vh 480px 100vh;
+}
+
+a {
+    text-decoration: none;
 }
