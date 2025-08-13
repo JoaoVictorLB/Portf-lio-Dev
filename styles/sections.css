@@ -93,6 +93,10 @@ body > section {
                 color: var(--gray-200);
             }
         }
+
+        .project:hover {
+        border: 1px solid var(--gray-300);
+    }
     }
 }
 
@@ -179,5 +183,8 @@ body > section {
             }
         }
 
+        a:hover {
+            border: 1px solid var(--blue);
+        }
     }
 }
