@@ -1,0 +1,23 @@
+.text-align-center {
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+}
+
+.grid-flow-col {
+    grid-auto-flow: column;
+}
+
+.justify-items-center {
+    justify-items: center;
+}
+
+.gap-16 {
+    gap: 16px;
+}
+
+.gap-24 {
+    gap: 24px;
+}

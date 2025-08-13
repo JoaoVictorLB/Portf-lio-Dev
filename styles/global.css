@@ -26,22 +26,20 @@
     --text-sm: normal 14px/140% "Maven Pro", sans-serif;
 }
 
-.grid {
-    display: grid;
+h2 {
+    font: var(--title-md);
+    color: var(--gray-100);
 }
 
-.grid-flow-col {
-    grid-auto-flow: column;
+h3 {
+    font: var(--subtitle);
 }
 
-.justify-items-center {
-    justify-items: center;
+h4 {
+    font: var(--title-sm);
+    color: var(--gray-100);
 }
 
-.gap-16 {
-    gap: 16px;
-}
-
-.text-align-center {
-    text-align: center;
+p {
+    font: var(--text-sm);
 }
